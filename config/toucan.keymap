@@ -60,7 +60,7 @@
         main {
             display-name = "Base";
             bindings = <
-&kp BSPC        &kp Q  &kp W  &kp E             &kp R               &kp T             &kp Y    &kp U            &kp I                &kp O    &kp P     &kp BACKSLASH
+&kp BACKSLASH   &kp Q  &kp W  &kp E             &kp R               &kp T             &kp Y    &kp U            &kp I                &kp O    &kp P     &kp BSPC
 &kp TAB         &kp A  &kp S  &kp D             &al SYMBOLS F       &kp G             &kp H    &kp J            &kp K                &kp L    &kp SEMI  &kp SQT
 &kp UNDERSCORE  &kp Z  &kp X  &am RCMD C        &am LEFT_CONTROL V  &kp B             &kp N    &al SYMBOLS M    &am LCTRL COMMA      &kp DOT  &kp FSLH  &kp PLUS
                               &al ARROWS MINUS  &kp LEFT_ALT        &kp LEFT_SHIFT    &kp RET  &kp SPACE        &am RIGHT_ALT EQUAL
