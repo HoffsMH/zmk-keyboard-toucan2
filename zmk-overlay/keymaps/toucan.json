@@ -1,0 +1,1971 @@
+{
+ "keyboard": "toucan",
+ "keys": [
+  {
+   "x": 0.0,
+   "y": 0.345,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 0.933,
+   "y": 0.345,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 1.867,
+   "y": 0.112,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 2.8,
+   "y": 0.0,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 3.733,
+   "y": 0.112,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 4.667,
+   "y": 0.224,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 7.467,
+   "y": 0.224,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 8.4,
+   "y": 0.112,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 9.333,
+   "y": 0.0,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 10.267,
+   "y": 0.112,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 11.2,
+   "y": 0.345,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 12.133,
+   "y": 0.345,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 0.0,
+   "y": 1.279,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 0.933,
+   "y": 1.279,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 1.867,
+   "y": 1.045,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 2.8,
+   "y": 0.933,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 3.733,
+   "y": 1.045,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 4.667,
+   "y": 1.157,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 7.467,
+   "y": 1.157,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 8.4,
+   "y": 1.045,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 9.333,
+   "y": 0.933,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 10.267,
+   "y": 1.045,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 11.2,
+   "y": 1.279,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 12.133,
+   "y": 1.279,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 0.0,
+   "y": 2.212,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 0.933,
+   "y": 2.212,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 1.867,
+   "y": 1.979,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 2.8,
+   "y": 1.867,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 3.733,
+   "y": 1.979,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 4.667,
+   "y": 2.091,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 7.467,
+   "y": 2.091,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 8.4,
+   "y": 1.979,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 9.333,
+   "y": 1.867,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 10.267,
+   "y": 1.979,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 11.2,
+   "y": 2.212,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 12.133,
+   "y": 2.212,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 3.267,
+   "y": 2.912,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  },
+  {
+   "x": 4.287,
+   "y": 3.019,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 12.0
+  },
+  {
+   "x": 5.283,
+   "y": 3.296,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 24.0
+  },
+  {
+   "x": 6.85,
+   "y": 3.296,
+   "w": 0.933,
+   "h": 0.933,
+   "r": -24.0
+  },
+  {
+   "x": 7.847,
+   "y": 3.019,
+   "w": 0.933,
+   "h": 0.933,
+   "r": -12.0
+  },
+  {
+   "x": 8.867,
+   "y": 2.912,
+   "w": 0.933,
+   "h": 0.933,
+   "r": 0
+  }
+ ],
+ "layers": [
+  {
+   "name": "Base",
+   "keys": [
+    {
+     "tap": "bksp",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       42,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "Q",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       20,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "W",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       26,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "E",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       8,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "R",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       21,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "T",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       23,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "Y",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       28,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "U",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       24,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "I",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       12,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "O",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       18,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "P",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       19,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "\\",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       49,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "tab",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       43,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "A",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "S",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       22,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "D",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       7,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "F",
+     "hold": "sym<->num",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       9,
+       0
+      ]
+     ],
+     "layer": 2
+    },
+    {
+     "tap": "G",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       10,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "H",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       11,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "J",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       13,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "K",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       14,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "L",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       15,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": ";",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       51,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "'",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       52,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "_",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       45,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "Z",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       29,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "X",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       27,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "C",
+     "hold": "rcmd",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       6,
+       0
+      ]
+     ],
+     "mod": 128
+    },
+    {
+     "tap": "V",
+     "hold": "ctrl",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       25,
+       0
+      ]
+     ],
+     "mod": 1
+    },
+    {
+     "tap": "B",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       5,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "N",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       17,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "M",
+     "hold": "sym<->num",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       16,
+       0
+      ]
+     ],
+     "layer": 2
+    },
+    {
+     "tap": ",",
+     "hold": "ctrl",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       54,
+       0
+      ]
+     ],
+     "mod": 1
+    },
+    {
+     "tap": ".",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       55,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "/",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       56,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "+",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       46,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "-",
+     "hold": "arrows",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       45,
+       0
+      ]
+     ],
+     "layer": 3
+    },
+    {
+     "tap": "alt",
+     "hold": "",
+     "shifted": "",
+     "mod": 4
+    },
+    {
+     "tap": "shift",
+     "hold": "",
+     "shifted": "",
+     "mod": 2
+    },
+    {
+     "tap": "enter",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       40,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "space",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       44,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "=",
+     "hold": "ralt",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       46,
+       0
+      ]
+     ],
+     "mod": 64
+    }
+   ]
+  },
+  {
+   "name": "mac",
+   "keys": [
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "C",
+     "hold": "alt",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       6,
+       0
+      ]
+     ],
+     "mod": 4
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "cmd",
+     "hold": "",
+     "shifted": "",
+     "mod": 8
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "=",
+     "hold": "ctrl+alt+rcmd",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       46,
+       0
+      ]
+     ],
+     "mod": 133
+    }
+   ]
+  },
+  {
+   "name": "sym<->num",
+   "keys": [
+    {
+     "trans": true
+    },
+    {
+     "tap": "$",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       33,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "(",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       38,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "#",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       32,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": ")",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       39,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "!",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       30,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "@",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       31,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "7",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       36,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "8",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       37,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "9",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       38,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "-",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       45,
+       0
+      ]
+     ]
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "&",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       36,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "{",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       47,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "^",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       35,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "}",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       48,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "~",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       53,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "*",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       37,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "4",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       33,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "5",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       34,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "6",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       35,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "+",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       46,
+       2
+      ]
+     ]
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "%",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       34,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "[",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       47,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "*",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       37,
+       2
+      ]
+     ]
+    },
+    {
+     "tap": "]",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       48,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "`",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       53,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "0",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       39,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "1",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       30,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "2",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       31,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "3",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       32,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": ".",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       55,
+       0
+      ]
+     ]
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "mclick",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "click",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    }
+   ]
+  },
+  {
+   "name": "arrows",
+   "keys": [
+    {
+     "trans": true
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "cmd",
+     "hold": "",
+     "shifted": "",
+     "mod": 8
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "←",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       80,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "↓",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       81,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "↑",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       82,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "→",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       79,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "F5",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       62,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "&msc SCRL_DOWN",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "&msc SCRL_UP",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "F8",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       7,
+       65,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "shift+alt",
+     "hold": "",
+     "shifted": "",
+     "mod": 6
+    },
+    {
+     "tap": "bluetooth",
+     "hold": "",
+     "shifted": "",
+     "layer": 5
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    }
+   ]
+  },
+  {
+   "name": "mouse",
+   "keys": [
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "trans": true
+    },
+    {
+     "tap": "mclick",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "click",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "rclick",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "click",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "rclick",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "mclick",
+     "hold": "",
+     "shifted": ""
+    }
+   ]
+  },
+  {
+   "name": "bluetooth",
+   "keys": [
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "vol+",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       12,
+       233,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "bt clr",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "next",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       12,
+       181,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "play",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       12,
+       205,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "bt 0",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "bt 1",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "bt 2",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "bt 3",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "vol-",
+     "hold": "",
+     "shifted": "",
+     "out": [
+      [
+       12,
+       234,
+       0
+      ]
+     ]
+    },
+    {
+     "tap": "Base",
+     "hold": "toggle",
+     "shifted": ""
+    },
+    {
+     "tap": "mac",
+     "hold": "toggle",
+     "shifted": "",
+     "layer": 1
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": ""
+    }
+   ]
+  }
+ ]
+}
