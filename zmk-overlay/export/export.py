@@ -212,8 +212,13 @@ def export(keymap_path, zmk_keyboard=None):
     parser = Parser(cfg.parse_config, None)
     keymap_path = Path(keymap_path)
     layout_spec, data = parser._parse(keymap_path.read_text(), str(keymap_path))
+    # A QMK info.json beside the keymap (config/<keymap>.json) gives the
+    # physical layout for boards keymap-drawer does not know.
+    info_json = keymap_path.with_suffix(".json")
     if zmk_keyboard:
         layout_spec = {"zmk_keyboard": zmk_keyboard}
+    elif info_json.is_file() and "layouts" in json.loads(info_json.read_text()):
+        layout_spec = {"qmk_info_json": info_json}
     physical = PhysicalLayoutGenerator(config=cfg, **layout_spec).generate()
 
     analyzer = Analyzer(parser, ZmkCodes())
